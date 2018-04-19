@@ -105,6 +105,10 @@ Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo
 ``
 
 ## Organización de test
+>      * `>.\bin\phpunit --group users –repeat 20`
+>      * `>.\bin\phpunit --group users`
+>      * `>.\bin\phpunit --group users –testdox`
+
 > :+1: Test independientes, y al finalizar, no han alterado la bd
 * Test unitarios: `**/*Test`
    * Pruebas de métodos aislados con cierta complejidad
