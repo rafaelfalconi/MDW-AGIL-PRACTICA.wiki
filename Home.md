@@ -43,7 +43,7 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 > 1. Server Symfony 
 >      * `>php bin/console server:run
 > 1. Doctrine 
->      * `>doctrine:cache:clear
+>      * `>php bin/console/ doctrine:cache:clear
 >      * `>doctrine:cache:clear-collection-region
 >      * `>doctrine:cache:clear-entity-region
 >      * `>doctrine:cache:clear-metadata
@@ -67,7 +67,7 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>doctrine:mapping:info
 >      * `>doctrine:query:dql
 >      * `>doctrine:query:sql
->      * `>doctrine:schema:create
+>      * `>php bin/console/ doctrine:schema:create
 >      * `>doctrine:schema:drop
 >      * `>doctrine:schema:update
 >      * `>doctrine:schema:validate
