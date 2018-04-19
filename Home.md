@@ -16,22 +16,7 @@ Una empresa hotelera desea revolucionar el alquiler de habitaciones de hotel med
 * `Xampp`
 
 
-## Organización de test
-> :+1: Test independientes, y al finalizar, no han alterado la bd
-* Test unitarios: `**/*Test`
-   * Pruebas de métodos aislados con cierta complejidad
-* Test de integración: `**/*IT`
-   * Pruebas de la BD, Querys...
-   * Pruebas completas de la lógica de negocio, correctas e incorrectas
-* Test de funcionalidad: `**/*FunctionalTesting`
-   * Pruebas de seguridad del API
-   * Pruebas de las peticiones correctas del API
-* Agrupación de test para pruebas locales (:exclamation: por orden alfabético):
-   * `All<package>Tests`
-   * `All<package>IntegrationTests`
-   * `All<package>FunctionalTests`
-* El test raíz dispara todos los test de la aplicación, es(:exclamation: ordenado por Test, IT, FunctionalTesting y orden alfabético):
-   * `AllMiwTests`  
+
 
 ## Ecosistema
 ### Github
@@ -80,3 +65,20 @@ Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo
 - mvn org.jacoco:jacoco-maven-plugin:prepare-agent verify
 - mvn sonar:sonar -Dsonar.organization=miw-upm-github -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=$SONAR
 ``
+
+## Organización de test
+> :+1: Test independientes, y al finalizar, no han alterado la bd
+* Test unitarios: `**/*Test`
+   * Pruebas de métodos aislados con cierta complejidad
+* Test de integración: `**/*IT`
+   * Pruebas de la BD, Querys...
+   * Pruebas completas de la lógica de negocio, correctas e incorrectas
+* Test de funcionalidad: `**/*FunctionalTesting`
+   * Pruebas de seguridad del API
+   * Pruebas de las peticiones correctas del API
+* Agrupación de test para pruebas locales (:exclamation: por orden alfabético):
+   * `All<package>Tests`
+   * `All<package>IntegrationTests`
+   * `All<package>FunctionalTests`
+* El test raíz dispara todos los test de la aplicación, es(:exclamation: ordenado por Test, IT, FunctionalTesting y orden alfabético):
+   * `AllMiwTests`  
