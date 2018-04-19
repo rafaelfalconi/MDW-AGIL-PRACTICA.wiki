@@ -37,10 +37,10 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>git checkout issue`   
 >      * `>git push origin issue`   
 ### Lista de Comandos frecuentes
-> Composer
+> 1. Composer
 >      * `>Composer install 
 >      * `>Composer update
->Server Symfony 
+> 1. Server Symfony 
 >      * `>php bin/console server:run
 ### Travis-CI
 Integración continua con **Travis-CI**. Se despliega para pruebas con el servicio de BD de mongodb y ejecución secuencial de los test: Unitarios, de Integración y Funcionales
