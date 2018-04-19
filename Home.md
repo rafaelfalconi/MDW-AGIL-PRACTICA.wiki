@@ -24,10 +24,12 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 
 #### Proceso de subida de nuevo código:
 > 1. Comprobar el [Travis-CI](https://travis-ci.org/miw-upm/betca-tpv-spring/builds) del proyecto y ver que todos los test son correctos en develop. [![Build Status](https://travis-ci.org/miw-upm/betca-tpv-spring.svg?branch=develop)](https://travis-ci.org/miw-upm/betca-tpv-spring)
-> 1. Sincronizar la rama **develop** con la remota (**origin/develop**): `>git pull origin develop`
+> 1. Sincronizar la rama **develop** con la remota (**origin/develop**): 
+>     * `>git checkout develop
+>     * `>git pull origin develop`
 > 1. Si fuera necesario, actualizar la rama _issue_ con los últimos cambios de _develop_:   
 >     * `>git checkout issue`   
->     * `>git merge develop --no-ff`
+>     * `>git merge develop --no-ff
 > 1. Lanzar todos los test y asegurarse que no hay errores
 > 1. Actualizar _develop_ con los nuevos cambios de mi rama (**repetir los pasos 2 y 3**):  
 >      * `>git checkout develop`   
