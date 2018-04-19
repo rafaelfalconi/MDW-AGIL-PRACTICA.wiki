@@ -1,0 +1,77 @@
+# Proyecto TPV. Tecnología Spring
+
+#### Back-end con Tecnologías de Código Abierto (SPRING). [Máster en Ingeniería Web por la U.P.M.](http://miw.etsisi.upm.es)
+Este proyecto es la práctica de Spring desarrollada de forma colaborativa por todos los alumnos. Se parte de la versión `core`, ya implementada, y se pretende ampliar con un conjunto de mejoras.  
+
+Un **T**erminal **P**unto de **V**enta es un sistema informático que gestiona el proceso de venta mediante una interfaz accesible para los vendedores o compradores.
+
+Un único sistema informático permite la creación e impresión del recibo ticket o factura de venta —con los detalles de las referencias y precios— de los artículos vendidos, actualiza los cambios en el nivel de existencias de mercancías (STOCK) en la base de datos...
+
+## Tecnologías
+* `Spring-boot`
+* `Mongodb`
+
+## Organización de test
+> :+1: Test independientes, y al finalizar, no han alterado la bd
+* Test unitarios: `**/*Test`
+   * Pruebas de métodos aislados con cierta complejidad
+* Test de integración: `**/*IT`
+   * Pruebas de la BD, Querys...
+   * Pruebas completas de la lógica de negocio, correctas e incorrectas
+* Test de funcionalidad: `**/*FunctionalTesting`
+   * Pruebas de seguridad del API
+   * Pruebas de las peticiones correctas del API
+* Agrupación de test para pruebas locales (:exclamation: por orden alfabético):
+   * `All<package>Tests`
+   * `All<package>IntegrationTests`
+   * `All<package>FunctionalTests`
+* El test raíz dispara todos los test de la aplicación, es(:exclamation: ordenado por Test, IT, FunctionalTesting y orden alfabético):
+   * `AllMiwTests`  
+
+## Ecosistema
+### Github
+Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Historia**, con aportaciones frecuentes a _develop_, y dividido por tareas.  
+
+#### Proceso de subida de nuevo código:
+> 1. Comprobar el [Travis-CI](https://travis-ci.org/miw-upm/betca-tpv-spring/builds) del proyecto y ver que todos los test son correctos en develop. [![Build Status](https://travis-ci.org/miw-upm/betca-tpv-spring.svg?branch=develop)](https://travis-ci.org/miw-upm/betca-tpv-spring)
+> 1. Sincronizar la rama **develop** con la remota (**origin/develop**): `>git pull origin develop`
+> 1. Si fuera necesario, actualizar la rama _issue_ con los últimos cambios de _develop_:   
+>     * `>git checkout issue`   
+>     * `>git merge develop --no-ff`
+> 1. Lanzar todos los test y asegurarse que no hay errores
+> 1. Actualizar _develop_ con los nuevos cambios de mi rama (**repetir los pasos 2 y 3**):  
+>      * `>git checkout develop`   
+>      * `>git merge issue --no-ff`
+> 1. Subir la rama _develop_ al remoto: `>git push origin develop`   
+> 1. Activar la rama _issue_ para seguir con el desarrollo y subirla al remoto:   
+>      * `>git checkout issue`   
+>      * `>git push origin issue`   
+
+### Travis-CI
+Integración continua con **Travis-CI**. Se despliega para pruebas con el servicio de BD de mongodb y ejecución secuencial de los test: Unitarios, de Integración y Funcionales
+```yaml
+services:
+  - mongodb
+script:
+# Test
+- mvn -Dtest=**/*Test test
+# Integration Test
+- if [ $TRAVIS_TEST_RESULT == 0 ];
+     then  mvn -Dtest=**/*IT package; 
+     else  echo "ERRORES!!! ... se abortan resto de test"; 
+  fi
+# Functional Testing
+- if [ $TRAVIS_TEST_RESULT == 0 ];
+     then  mvn -Dtest=**/*FunctionalTesting verify;
+     else  echo "ERRORES!!! ... se abortan resto de test"; 
+  fi
+```
+### Sonarcloud
+En el la cuenta de **Sonarcloud**, en la página `My Account>Security`, se ha generado un **token**.   
+En la cuenta de **Travis-CI**, dentro del proyecto, en `More options>Settings`, se ha creado una variable de entorno llamada `SONAR` cuyo contenido es el **token** de **Sonar**.    
+Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo siguiente:
+```yml
+# Sonarcloud
+- mvn org.jacoco:jacoco-maven-plugin:prepare-agent verify
+- mvn sonar:sonar -Dsonar.organization=miw-upm-github -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=$SONAR
+``
