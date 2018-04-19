@@ -102,7 +102,7 @@ Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo
 # Sonarcloud
 - mvn org.jacoco:jacoco-maven-plugin:prepare-agent verify
 - mvn sonar:sonar -Dsonar.organization=miw-upm-github -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=$SONAR
-``
+
 
 ## Organización de test
 >      * `>.\bin\phpunit --group users –repeat 20`
@@ -124,3 +124,6 @@ Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo
    * `All<package>FunctionalTests`
 * El test raíz dispara todos los test de la aplicación, es(:exclamation: ordenado por Test, IT, FunctionalTesting y orden alfabético):
    * `AllMiwTests`  
+
+## Arquitectura de paquetes
+![](https://github.com/miw-upm/betca-tpv-spring/blob/develop/docs/tpv-architecture.png)
