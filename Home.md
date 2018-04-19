@@ -1,15 +1,20 @@
 # Proyecto TPV. Tecnología Spring
 
 #### Back-end con Tecnologías de Código Abierto (SPRING). [Máster en Ingeniería Web por la U.P.M.](http://miw.etsisi.upm.es)
-Este proyecto es la práctica de Spring desarrollada de forma colaborativa por todos los alumnos. Se parte de la versión `core`, ya implementada, y se pretende ampliar con un conjunto de mejoras.  
+Este proyecto es la práctica de MDW AGIL desarrollada de forma colaborativa con el grupo.
 
-Un **T**erminal **P**unto de **V**enta es un sistema informático que gestiona el proceso de venta mediante una interfaz accesible para los vendedores o compradores.
+Un **T**erminal **P**unto de **V**enta es un sistema informático que gestiona el proceso de venta mediante una interfaz accesible para los clientes para la reserva de habitaciones.
 
-Un único sistema informático permite la creación e impresión del recibo ticket o factura de venta —con los detalles de las referencias y precios— de los artículos vendidos, actualiza los cambios en el nivel de existencias de mercancías (STOCK) en la base de datos...
+Una empresa hotelera desea revolucionar el alquiler de habitaciones de hotel mediante la oferta de habitaciones por horas. Para ello, desea realizar una aplicación web para la gestión de la disponibilidad y de las reservas online de las habitaciones. Para alcanzar este objetivo, ha encomendado a los profesores de Metodologías de Desarrollo Web verificar el avance del proyecto e interactuar con los equipos de desarrollo de la ETSISI.
 
 ## Tecnologías
-* `Spring-boot`
-* `Mongodb`
+* `Php symfony`
+* `Mysql`
+
+## Herramienta
+* `PhpStrom`
+* `Xampp`
+
 
 ## Organización de test
 > :+1: Test independientes, y al finalizar, no han alterado la bd
