@@ -42,6 +42,39 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>Composer update
 > 1. Server Symfony 
 >      * `>php bin/console server:run
+> 1. Doctrine 
+>      * `>doctrine:cache:clear
+>      * `>doctrine:cache:clear-collection-region
+>      * `>doctrine:cache:clear-entity-region
+>      * `>doctrine:cache:clear-metadata
+>      * `>doctrine:cache:clear-query
+>      * `>doctrine:cache:clear-query-region
+>      * `>doctrine:cache:clear-result
+>      * `>doctrine:cache:contains
+>      * `>doctrine:cache:delete
+>      * `>doctrine:cache:flush
+>      * `>doctrine:cache:stats
+>      * `>doctrine:database:create
+>      * `>doctrine:database:drop
+>      * `>doctrine:database:import
+>      * `>doctrine:ensure-production-settings
+>      * `>doctrine:generate:crud
+>      * `>doctrine:generate:entities
+>      * `>doctrine:generate:entity
+>      * `>doctrine:generate:form
+>      * `>doctrine:mapping:convert
+>      * `>doctrine:mapping:import
+>      * `>doctrine:mapping:info
+>      * `>doctrine:query:dql
+>      * `>doctrine:query:sql
+>      * `>doctrine:schema:create
+>      * `>doctrine:schema:drop
+>      * `>doctrine:schema:update
+>      * `>doctrine:schema:validate
+>      * `>generate:doctrine:crud
+>      * `>generate:doctrine:entity
+>      * `>generate:doctrine:form
+
 ### Travis-CI
 Integración continua con **Travis-CI**. Se despliega para pruebas con el servicio de BD de mongodb y ejecución secuencial de los test: Unitarios, de Integración y Funcionales
 ```yaml
