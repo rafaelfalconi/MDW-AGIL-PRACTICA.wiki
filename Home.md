@@ -1,6 +1,6 @@
-# Proyecto TPV. Tecnología Spring
+# Proyecto TPV. Tecnología PHP
 
-#### Back-end con Tecnologías de Código Abierto (SPRING). [Máster en Ingeniería Web por la U.P.M.](http://miw.etsisi.upm.es)
+#### Back-end y Fron-end con Tecnologías de Código Abierto (PHP). [Máster en Ingeniería Web por la U.P.M.](http://miw.etsisi.upm.es)
 Este proyecto es la práctica de MDW AGIL desarrollada de forma colaborativa con el grupo.
 
 Un **T**erminal **P**unto de **V**enta es un sistema informático que gestiona el proceso de venta mediante una interfaz accesible para los clientes para la reserva de habitaciones.
@@ -36,7 +36,12 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 > 1. Activar la rama _issue_ para seguir con el desarrollo y subirla al remoto:   
 >      * `>git checkout issue`   
 >      * `>git push origin issue`   
-
+### Lista de Comandos frecuentes
+> Composer
+>      * `>Composer install 
+>      * `>Composer update
+>Server Symfony 
+>      * `>php bin/console server:run
 ### Travis-CI
 Integración continua con **Travis-CI**. Se despliega para pruebas con el servicio de BD de mongodb y ejecución secuencial de los test: Unitarios, de Integración y Funcionales
 ```yaml
