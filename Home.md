@@ -43,37 +43,37 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 > 1. Server Symfony 
 >      * `>php bin/console server:run
 > 1. Doctrine 
->      * `>php bin/console/ doctrine:cache:clear
->      * `>doctrine:cache:clear-collection-region
->      * `>doctrine:cache:clear-entity-region
->      * `>doctrine:cache:clear-metadata
->      * `>doctrine:cache:clear-query
->      * `>doctrine:cache:clear-query-region
->      * `>doctrine:cache:clear-result
->      * `>doctrine:cache:contains
->      * `>doctrine:cache:delete
->      * `>doctrine:cache:flush
->      * `>doctrine:cache:stats
->      * `>doctrine:database:create
->      * `>doctrine:database:drop
->      * `>doctrine:database:import
->      * `>doctrine:ensure-production-settings
->      * `>doctrine:generate:crud
->      * `>doctrine:generate:entities
->      * `>doctrine:generate:entity
->      * `>doctrine:generate:form
->      * `>doctrine:mapping:convert
->      * `>doctrine:mapping:import
->      * `>doctrine:mapping:info
->      * `>doctrine:query:dql
->      * `>doctrine:query:sql
->      * `>php bin/console/ doctrine:schema:create
->      * `>doctrine:schema:drop
->      * `>doctrine:schema:update
->      * `>doctrine:schema:validate
->      * `>generate:doctrine:crud
->      * `>generate:doctrine:entity
->      * `>generate:doctrine:form
+>      * `>php bin/console doctrine:cache:clear
+>      * `>php bin/console doctrine:cache:clear-collection-region
+>      * `>php bin/console doctrine:cache:clear-entity-region
+>      * `>php bin/console doctrine:cache:clear-metadata
+>      * `>php bin/console doctrine:cache:clear-query
+>      * `>php bin/console doctrine:cache:clear-query-region
+>      * `>php bin/console doctrine:cache:clear-result
+>      * `>php bin/console doctrine:cache:contains
+>      * `>php bin/console doctrine:cache:delete
+>      * `>php bin/console doctrine:cache:flush
+>      * `>php bin/console doctrine:cache:stats
+>      * `>php bin/console doctrine:database:create
+>      * `>php bin/console doctrine:database:drop
+>      * `>php bin/console doctrine:database:import
+>      * `>php bin/console doctrine:ensure-production-settings
+>      * `>php bin/console doctrine:generate:crud
+>      * `>php bin/console doctrine:generate:entities
+>      * `>php bin/console doctrine:generate:entity
+>      * `>php bin/console doctrine:generate:form
+>      * `>php bin/console doctrine:mapping:convert
+>      * `>php bin/console doctrine:mapping:import
+>      * `>php bin/console doctrine:mapping:info
+>      * `>php bin/console doctrine:query:dql
+>      * `>php bin/console doctrine:query:sql
+>      * `>php bin/console doctrine:schema:create
+>      * `>php bin/console doctrine:schema:drop
+>      * `>php bin/console doctrine:schema:update
+>      * `>php bin/console doctrine:schema:validate
+>      * `>php bin/console generate:doctrine:crud
+>      * `>php bin/console generate:doctrine:entity
+>      * `>php bin/console generate:doctrine:form
 
 ### Travis-CI
 Integración continua con **Travis-CI**. Se despliega para pruebas con el servicio de BD de mongodb y ejecución secuencial de los test: Unitarios, de Integración y Funcionales
