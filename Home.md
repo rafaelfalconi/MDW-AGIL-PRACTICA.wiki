@@ -34,7 +34,8 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 > 1. Actualizar _develop_ con los nuevos cambios de mi rama (**repetir los pasos 2 y 3**):  
 >      * `>git checkout develop`   
 >      * `>git merge issue --no-ff`
-> 1. Subir la rama _develop_ al remoto: `>git push origin develop`   
+> 1. Subir la rama _develop_ al remoto: 
+>      * `>git push origin develop`   
 > 1. Activar la rama _issue_ para seguir con el desarrollo y subirla al remoto:   
 >      * `>git checkout issue`   
 >      * `>git push origin issue`   
