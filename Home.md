@@ -104,7 +104,7 @@ Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo
 
 
 ## Organización de test
->      * `> composer require phpunit\phpunit
+>      * `> composer require phpunit/phpunit
 >      * `>.\bin\phpunit users –repeat 20`
 >      * `>.\bin\phpunit --group users`
 >      * `>.\bin\phpunit --group users –testdox`
