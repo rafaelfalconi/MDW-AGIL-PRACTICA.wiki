@@ -1,9 +1,8 @@
-# Proyecto TPV. Tecnología PHP
+# Proyecto MDW-AGIL-PRACTICA. Tecnología PHP
 
 #### Back-end y Fron-end con Tecnologías de Código Abierto (PHP). [Máster en Ingeniería Web por la U.P.M.](http://miw.etsisi.upm.es)
 Este proyecto es la práctica de MDW AGIL desarrollada de forma colaborativa con el grupo.
 
-Un **T**erminal **P**unto de **V**enta es un sistema informático que gestiona el proceso de venta mediante una interfaz accesible para los clientes para la reserva de habitaciones.
 
 Una empresa hotelera desea revolucionar el alquiler de habitaciones de hotel mediante la oferta de habitaciones por horas. Para ello, desea realizar una aplicación web para la gestión de la disponibilidad y de las reservas online de las habitaciones. Para alcanzar este objetivo, ha encomendado a los profesores de Metodologías de Desarrollo Web verificar el avance del proyecto e interactuar con los equipos de desarrollo de la ETSISI.
 
@@ -74,40 +73,9 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>php bin/console generate:doctrine:entity
 >      * `>php bin/console generate:doctrine:form
 
-### Travis-CI
-Integración continua con **Travis-CI**. Se despliega para pruebas con el servicio de BD de mongodb y ejecución secuencial de los test: Unitarios, de Integración y Funcionales
-```yaml
-services:
-  - mongodb
-script:
-# Test
-- mvn -Dtest=**/*Test test
-# Integration Test
-- if [ $TRAVIS_TEST_RESULT == 0 ];
-     then  mvn -Dtest=**/*IT package; 
-     else  echo "ERRORES!!! ... se abortan resto de test"; 
-  fi
-# Functional Testing
-- if [ $TRAVIS_TEST_RESULT == 0 ];
-     then  mvn -Dtest=**/*FunctionalTesting verify;
-     else  echo "ERRORES!!! ... se abortan resto de test"; 
-  fi
-```
-### Sonarcloud
-En el la cuenta de **Sonarcloud**, en la página `My Account>Security`, se ha generado un **token**.   
-En la cuenta de **Travis-CI**, dentro del proyecto, en `More options>Settings`, se ha creado una variable de entorno llamada `SONAR` cuyo contenido es el **token** de **Sonar**.    
-Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo siguiente:
-```yml
-# Sonarcloud
-- mvn org.jacoco:jacoco-maven-plugin:prepare-agent verify
-- mvn sonar:sonar -Dsonar.organization=miw-upm-github -Dsonar.host.url=https://sonarcloud.io -Dsonar.login=$SONAR
-
-
 ## Organización de test
 >      * `> composer require phpunit/phpunit
 >      * `>.\bin\phpunit users –repeat 20`
 >      * `>.\bin\phpunit --group users`
 >      * `>.\bin\phpunit --group users –testdox`
 
-## Arquitectura de paquetes
-![](https://github.com/miw-upm/betca-tpv-spring/blob/develop/docs/tpv-architecture.png)
