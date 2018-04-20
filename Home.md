@@ -20,7 +20,6 @@ Una empresa hotelera desea revolucionar el alquiler de habitaciones de hotel med
 Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Historia**, con aportaciones frecuentes a _develop_, y dividido por tareas.  
 
 #### Proceso de subida de nuevo código:
-> 1. Comprobar el [Travis-CI](https://travis-ci.org/miw-upm/betca-tpv-spring/builds) del proyecto y ver que todos los test son correctos en develop. [![Build Status](https://travis-ci.org/miw-upm/betca-tpv-spring.svg?branch=develop)](https://travis-ci.org/miw-upm/betca-tpv-spring)
 > 1. Sincronizar la rama **develop** con la remota (**origin/develop**): 
 >     * `>git checkout develop`
 >     * `>git pull origin develop`
@@ -105,6 +104,7 @@ Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo
 
 
 ## Organización de test
+>      * `> composer require phpunit\phpunit
 >      * `>.\bin\phpunit --group users –repeat 20`
 >      * `>.\bin\phpunit --group users`
 >      * `>.\bin\phpunit --group users –testdox`
