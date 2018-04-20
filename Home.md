@@ -105,25 +105,9 @@ Se ha incorporado al fichero de `.travis.yml` para la conexión con Travis-CI lo
 
 ## Organización de test
 >      * `> composer require phpunit\phpunit
->      * `>.\bin\phpunit --group users –repeat 20`
+>      * `>.\bin\phpunit users –repeat 20`
 >      * `>.\bin\phpunit --group users`
 >      * `>.\bin\phpunit --group users –testdox`
-
-> :+1: Test independientes, y al finalizar, no han alterado la bd
-* Test unitarios: `**/*Test`
-   * Pruebas de métodos aislados con cierta complejidad
-* Test de integración: `**/*IT`
-   * Pruebas de la BD, Querys...
-   * Pruebas completas de la lógica de negocio, correctas e incorrectas
-* Test de funcionalidad: `**/*FunctionalTesting`
-   * Pruebas de seguridad del API
-   * Pruebas de las peticiones correctas del API
-* Agrupación de test para pruebas locales (:exclamation: por orden alfabético):
-   * `All<package>Tests`
-   * `All<package>IntegrationTests`
-   * `All<package>FunctionalTests`
-* El test raíz dispara todos los test de la aplicación, es(:exclamation: ordenado por Test, IT, FunctionalTesting y orden alfabético):
-   * `AllMiwTests`  
 
 ## Arquitectura de paquetes
 ![](https://github.com/miw-upm/betca-tpv-spring/blob/develop/docs/tpv-architecture.png)
