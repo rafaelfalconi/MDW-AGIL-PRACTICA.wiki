@@ -35,9 +35,12 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>git checkout issue`   
 >      * `>git push origin issue`   
 ### Lista de Comandos frecuentes
+> 1. Symfony ver version 
+>      * `>php bin/console --version
+>      * `>php bin/console debug:router
 > 1. Composer
->      * `>Composer install 
->      * `>Composer update
+>      * `>composer install 
+>      * `>composer update
 > 1. Server Symfony 
 >      * `>php bin/console server:run
 > 1. Doctrine 
