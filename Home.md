@@ -15,7 +15,7 @@ Una empresa hotelera desea revolucionar el alquiler de habitaciones de hotel med
 * `Xampp`
 
 ## Códigos de estado de respuesta HTTP
-* `[http status codes](https://developer.mozilla.org/es/docs/Web/HTTP/Status)`
+* [http status codes](https://developer.mozilla.org/es/docs/Web/HTTP/Status)
 
 ## Ecosistema
 ### Github
