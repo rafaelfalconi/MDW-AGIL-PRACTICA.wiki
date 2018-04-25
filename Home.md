@@ -14,6 +14,9 @@ Una empresa hotelera desea revolucionar el alquiler de habitaciones de hotel med
 * `PhpStrom`
 * `Xampp`
 
+## Códigos de estado de respuesta HTTP
+* `[http status codes](https://developer.mozilla.org/es/docs/Web/HTTP/Status)`
+
 ## Ecosistema
 ### Github
 Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Historia**, con aportaciones frecuentes a _develop_, y dividido por tareas.  
