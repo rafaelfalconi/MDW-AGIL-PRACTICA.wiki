@@ -80,6 +80,8 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>php bin/console generate:doctrine:form
 
 ## Organización de test
+phpunit/
+>      * `> [Pruebas Unitarias/Integrales/Funcionales](http://www.memoriasdeunaprendiz.com/symfony/6-pruebas-unitarias-funcionales-phpunit/)
 >      * `> composer require phpunit/phpunit
 >      * `>.\bin\phpunit users –repeat 20`
 >      * `>.\bin\phpunit --group users`
