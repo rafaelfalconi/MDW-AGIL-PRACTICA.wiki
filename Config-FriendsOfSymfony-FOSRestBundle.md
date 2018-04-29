@@ -7,16 +7,14 @@ Este proyecto es la práctica de MDW AGIL desarrollada de forma colaborativa con
 ## Routing
 The RestBundle provides custom route loaders to help in defining REST friendly routes as well as reducing the manual work of configuring routes and the given requirements (like making sure that only GET may be used in certain routes etc.).
 
-## Install pakages for Fostrest
->1. * [Install FosrestBundle](http://symfony.com/doc/current/bundles/FOSRestBundle/1-setting_up_the_bundle.html)
->   * `>$ composer require friendsofsymfony/rest-bundle`
-
->1. * [Install JMSSerializerBundle](https://jmsyst.com/bundles/JMSSerializerBundle)
->   * `>$ composer require jms/serializer-bundle`
-
->1. * [Install JMSSerializerBundle](https://jmsyst.com/bundles/JMSSerializerBundle)
->   * `>$  composer req cors`
->   * `>$  composer require nelmio/cors-bundle`
+#### Install pakages for Fostrest
+> 1. [Install FosrestBundle](http://symfony.com/doc/current/bundles/FOSRestBundle/1-setting_up_the_bundle.html)
+>     * `>$ composer require friendsofsymfony/rest-bundle`
+> 1. [Install JMSSerializerBundle](https://jmsyst.com/bundles/JMSSerializerBundle)
+>     * `>$ composer require jms/serializer-bundle`
+> 1. [Install JMSSerializerBundle](https://jmsyst.com/bundles/JMSSerializerBundle)
+>     * `>$  composer req cors`
+>     * `>$  composer require nelmio/cors-bundle`
 
 
 ## Config.yml
