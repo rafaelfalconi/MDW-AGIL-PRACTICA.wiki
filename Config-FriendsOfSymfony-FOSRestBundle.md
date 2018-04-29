@@ -27,9 +27,9 @@ nelmio_cors:
         allow_methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS']
         max_age: 3600
         hosts: []
-        origin_regex: false
+        origin_regex: false`
 
-# FOSRest Configuration
+* `# FOSRest Configuration
 fos_rest:
     body_listener: true
     versioning: true
