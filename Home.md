@@ -39,13 +39,13 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>git push origin issue`   
 ### Lista de Comandos frecuentes
 > 1. Symfony ver version 
->      * `>php bin/console --version
->      * `>php bin/console debug:router
+>      * `>php bin/console --version`
+>      * `>php bin/console debug:router`
 > 1. Composer
->      * `>composer install 
->      * `>composer update
+>      * `>composer install `
+>      * `>composer update`
 > 1. Server Symfony 
->      * `>php bin/console server:run
+>      * `>php bin/console server:run`
 > 1. Doctrine 
 >      * `>php bin/console doctrine:cache:clear`
 >      * `>php bin/console doctrine:cache:clear-collection-region`
@@ -81,7 +81,7 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 
 ## Organización de test
 *[Pruebas Unitarias/Integrales/Funcionales](http://www.memoriasdeunaprendiz.com/symfony/6-pruebas-unitarias-funcionales-phpunit/)
->      * `> composer require phpunit/phpunit
+>      * `> composer require phpunit/phpunit`
 >      * `>.\bin\phpunit users –repeat 20`
 >      * `>.\bin\phpunit --group users`
 >      * `>.\bin\phpunit --group users –testdox`
