@@ -46,6 +46,7 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>composer update`
 > 1. Server Symfony 
 >      * `>php bin/console server:run`
+
 > 1. Doctrine 
 >      * `>php bin/console doctrine:cache:clear`
 >      * `>php bin/console doctrine:cache:clear-collection-region`
@@ -82,7 +83,7 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 ## Organización de test
 > *[Pruebas Unitarias/Integrales/Funcionales](http://www.memoriasdeunaprendiz.com/symfony/6-pruebas-unitarias-funcionales-phpunit/)
 >      * `> composer require phpunit/phpunit`
->      * `>.\bin\phpunit users –repeat 20`
->      * `>.\bin\phpunit --group users`
->      * `>.\bin\phpunit --group users –testdox`
+>      * `> \bin\phpunit users –repeat 20`
+>      * `> \bin\phpunit --group users`
+>      * `> \bin\phpunit --group users –testdox`
 
