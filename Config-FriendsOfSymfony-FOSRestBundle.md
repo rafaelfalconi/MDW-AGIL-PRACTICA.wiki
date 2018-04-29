@@ -22,7 +22,8 @@ The RestBundle provides custom route loaders to help in defining REST friendly r
 
 
 ## Config.yml
-* ```# Nelmio CORS Configuration
+```
+# Nelmio CORS Configuration
 nelmio_cors:
     defaults:
         allow_credentials: false
@@ -31,9 +32,8 @@ nelmio_cors:
         allow_methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS']
         max_age: 3600
         hosts: []
-        origin_regex: false ```
-
-* ```# FOSRest Configuration
+        origin_regex: false 
+# FOSRest Configuration
 fos_rest:
     body_listener: true
     versioning: true
@@ -45,7 +45,8 @@ fos_rest:
     view:
         view_response_listener: 'force'
         formats:
-            json: true ```
+            json: true 
+```
 
 
 ## AppKernel.php
