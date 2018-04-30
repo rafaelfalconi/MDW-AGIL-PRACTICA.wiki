@@ -81,7 +81,7 @@ Se utilizará un flujo de trabajo ramificado (_Git Workflow_). Una rama por **Hi
 >      * `>php bin/console generate:doctrine:form`
 
 ## Organización de test
-> 1. [Tipos de PRuebas](http://www.javiergarzas.com/2014/07/tipos-de-pruebas-10-min.html)
+> 1. [Tipos de Pruebas](http://www.javiergarzas.com/2014/07/tipos-de-pruebas-10-min.html)
 > 1. [Pruebas Unitarias/Integrales/Funcionales](http://www.memoriasdeunaprendiz.com/symfony/6-pruebas-unitarias-
 funcionales-phpunit/)
 >     * `> composer require phpunit/phpunit`
